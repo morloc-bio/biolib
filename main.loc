@@ -1,0 +1,32 @@
+--' Every biolib module, at the versions pinned in package.yaml
+module biolib (*)
+
+import bio
+import bio-cpp
+import bio-rust
+import alnqc
+import alnqc-rust
+import coverage
+import coverage-rust
+import dup
+import dup-rust
+import quant
+import quant-rust
+import screen
+import screen-rust
+import seqqc
+import seqqc-rust
+import trim
+import trim-rust
+import umi
+import umi-rust
+import util
+import util-rust
+import deseq2
+import minimap
+import minimap-rust
+import multiqc
+import salmon
+import salmon-rust
+import star
+import star-rust

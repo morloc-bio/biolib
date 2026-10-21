@@ -1,0 +1,11 @@
+name: biolib
+version: 0.1.0
+homepage: https://github.com/morloc-bio/biolib
+synopsis: Wraps all biolib modules
+description: A meta-module re-exporting all biolib modules, with the git hash of each pinned by 'libman.py freeze'
+category: bioinformatics
+license: MIT
+author: "Zebulun Arendsee"
+maintainer: "z@morloc.io"
+github: https://github.com/morloc-bio/biolib
+bug-reports: https://github.com/morloc-bio/biolib/issues
