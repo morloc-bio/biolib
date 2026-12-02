@@ -1,7 +1,0 @@
-# biolib
-
-This is the top-level module that manages, tests, and snapshots all the
-biolib bioinformatics modules across all languages. `libman.py` (run from the
-symlink in the folder that holds the module repos) discovers module families,
-runs their test suites, runs git operations across a family, and freezes
-every module's HEAD into `package.yaml` and `snapshot.txt`.

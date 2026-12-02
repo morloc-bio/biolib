@@ -1,8 +1,9 @@
 name: biolib
+library: bio
 version: 0.1.0
 homepage: https://github.com/morloc-bio/biolib
 synopsis: Wraps all biolib modules
-description: A meta-module re-exporting all biolib modules, with the git hash of each pinned by 'libman.py freeze'
+description: A meta-module re-exporting all biolib modules, with the git hash of each pinned by 'meco pin freeze'
 category: bioinformatics
 license: MIT
 author: "Zebulun Arendsee"
