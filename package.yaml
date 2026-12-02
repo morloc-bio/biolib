@@ -1,6 +1,6 @@
 name: biolib
 library: bio
-version: 0.1.0
+version: 0.2.0
 homepage: https://github.com/morloc-bio/biolib
 synopsis: Wraps all biolib modules
 description: A meta-module re-exporting all biolib modules, with the git hash of each pinned by 'meco pin freeze'
@@ -10,3 +10,94 @@ author: "Zebulun Arendsee"
 maintainer: "z@morloc.io"
 github: https://github.com/morloc-bio/biolib
 bug-reports: https://github.com/morloc-bio/biolib/issues
+morloc-deps:
+  - name: alnqc
+    library: bio
+    git-hash: "17decb700707c6da5d2dfef0f807725aa6924e82"
+  - name: alnqc-rust
+    library: bio
+    git-hash: "6c558fa4ce264c17e5f01d145a9495d63a607f89"
+  - name: bio
+    library: bio
+    git-hash: "bbabc592bef723662f1b40b6cb3870815a62094f"
+  - name: bio-cpp
+    library: bio
+    git-hash: "e04a0d4c302ca15e5d7bf4680f8783e848c4befb"
+  - name: bio-rust
+    library: bio
+    git-hash: "7461998dda093a5f636f51536cd47964a8f500ef"
+  - name: convert
+    library: bio
+    git-hash: "2adbac004244c8fb6b6af3ba14ef0b7bd3d55f7f"
+  - name: convert-cpp
+    library: bio
+    git-hash: "c428430aa9baa8e4b2d7b95289b1ce6bdd760457"
+  - name: convert-rust
+    library: bio
+    git-hash: "bef3dcf23d591c5abdd35acd0748667e8455c5b7"
+  - name: coverage
+    library: bio
+    git-hash: "b57efae2c6636bdde34727c2c2ce32dce977c472"
+  - name: coverage-rust
+    library: bio
+    git-hash: "48ab2ec6e5b6a1c36b41fa9c223cec0cbbb63116"
+  - name: deseq2
+    library: bio
+    git-hash: "88f88914302e9403fd9739993c0779331efab6fd"
+  - name: dup
+    library: bio
+    git-hash: "e610ee772ac9eb0bb4a797f1886eff08b8532cd0"
+  - name: dup-rust
+    library: bio
+    git-hash: "19472b7ce98b0804a422bfef8cbfa5a8cff2ab93"
+  - name: minimap
+    library: bio
+    git-hash: "37650d6b58116399710cff81cabd7f7bcc39f15c"
+  - name: minimap-rust
+    library: bio
+    git-hash: "b043401f0a99831db93f6fe3d390b20d767fb5e2"
+  - name: multiqc
+    library: bio
+    git-hash: "296f590024d75ac729c5d947e15e52447924f9f1"
+  - name: quant
+    library: bio
+    git-hash: "8636bc9a46028b51eeb5e05751c62e0421dafe78"
+  - name: quant-rust
+    library: bio
+    git-hash: "f2629e75e59c96259a339eed1283187b0a628575"
+  - name: salmon
+    library: bio
+    git-hash: "bcf5df04654eea24d187b37bcd55951cf59ee209"
+  - name: salmon-rust
+    library: bio
+    git-hash: "8263b69fa9c009edac80f051f40750ee23c5ad95"
+  - name: screen
+    library: bio
+    git-hash: "0fd873f87e2f70b4011792444c69668dee418def"
+  - name: screen-rust
+    library: bio
+    git-hash: "c10dac257c2819efb5c4fc0e632094563bfbc083"
+  - name: seqqc
+    library: bio
+    git-hash: "be6cbdca851f029269ecb83f663b253711824a92"
+  - name: seqqc-rust
+    library: bio
+    git-hash: "ea4f3b1dbc21cf5bf4d6d7edd57837c1de26edf7"
+  - name: star
+    library: bio
+    git-hash: "f500fd048557fed8ce9d0ad81886d9561ae0364f"
+  - name: star-rust
+    library: bio
+    git-hash: "8ba2a6edd963e50cbe3277dd97b4da5fb19e0a0e"
+  - name: trim
+    library: bio
+    git-hash: "59209717f6fab674f2cc4c4626f4147a35931c23"
+  - name: trim-rust
+    library: bio
+    git-hash: "ed5b81fcb128a4635af27d4b5f80c34d99c6d536"
+  - name: umi
+    library: bio
+    git-hash: "ab32993e09df89212def49368bb3c60cec181832"
+  - name: umi-rust
+    library: bio
+    git-hash: "640223427458cf7f3190fac2e57e3baf5350bc6d"
